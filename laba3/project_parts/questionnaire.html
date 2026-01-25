@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Questionnaire</title>
+</head>
+<body>
+
+<h2>Анкета студента</h2>
+
+<form method="post" enctype="multipart/form-data">
+
+<fieldset>
+  <legend>Особисті дані</legend>
+
+  <label>Імʼя:
+    <input type="text" name="name" value="Назар" required>
+  </label><br><br>
+
+  <label>Email:
+    <input type="email" name="email" value="nazar@gmail.com"
+           autocomplete="off" pattern=".+@.+\..+" required>
+  </label><br><br>
+
+  <label>Телефон:
+    <input type="tel" name="tel" value="0981234567" pattern="[0-9]{10}">
+  </label><br><br>
+
+  <label>Дата народження:
+    <input type="date" name="date" value="2005-05-10">
+  </label><br><br>
+
+  <label>Коментар:
+    <textarea name="comment">Тестова анкета для лабораторної роботи №3</textarea>
+  </label>
+
+</fieldset>
+
+<fieldset>
+  <legend>Файли</legend>
+
+  <label>Завантажити аудіо:
+    <input type="file" name="audio" accept="audio/*" multiple>
+  </label>
+
+</fieldset>
+
+<br>
+<button type="submit">Відправити</button>
+<button type="reset">Очистити</button>
+
+</form>
+
+<br>
+<a href="../index.html">Повернутись на головну</a>
+
+</body>
+</html>
