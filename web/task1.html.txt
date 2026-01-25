@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Млинці з сиром</title>
+</head>
+<body>
+
+<h1 align="center"><font color="red">Млинці з сиром</font></h1>
+
+<h3 align="center"><i>Продукти:</i></h3>
+
+<p align="center">
+    <b>Борошно</b> – 1 склянка<br>
+    <b>Сметана домашня</b> – 3 ст. л. (для тіста)<br>
+    <b>Вода кип’ячена тепла (H<sub>2</sub>O)</b> – 2 склянки<br>
+    <b>Олія</b> – 2 ст. л.<br>
+    <b>Яйця</b> – 2 шт.<br>
+    <b>Сир домашній</b> – 250–300 г<br>
+    <b>Масло вершкове</b> – 50 г<br>
+    <b>Сіль</b> – щіпка<br>
+    <b>Цукор</b> – за смаком <u><font color="green">(можна не додавати)</font></u>
+</p>
+
+<hr width="60%" size="3" color="green">
+
+<p align="center">
+    <small><i>
+        Успіх смачних млинців залежить від того,<br>
+        які використані інгредієнти і що вибрано за основу!
+    </i></small>
+</p>
+
+</body>
+</html>

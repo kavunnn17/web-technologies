@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Page 1</title>
+</head>
+<body>
+
+<h1>PAGE 1</h1>
+
+<a href="page2.html">Перейти далі</a><br><br>
+
+<a href="nature/nature.jpg">Природа</a>
+
+</body>
+</html>

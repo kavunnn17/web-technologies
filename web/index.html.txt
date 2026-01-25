@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Index</title>
+</head>
+<body>
+
+<h1>INDEX</h1>
+
+<a href="page1.html">Перейти далі</a><br><br>
+
+<a href="https://google.com" target="_blank">
+    <img src="assets/google.png" width="150" alt="Google">
+</a>
+
+<br><br>
+
+<a href="animals/squirrel.jpg">Білочка</a>
+
+</body>
+</html>
+
