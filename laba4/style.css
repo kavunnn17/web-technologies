@@ -1,0 +1,67 @@
+/* універсальний селектор */
+* {
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  line-height: 40px;
+}
+
+/* селектор тегів */
+p {
+  color: green;
+  text-align: center;
+}
+
+div {
+  text-align: justify;
+}
+
+/* селектори класів */
+.red {
+  color: red;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.shadow {
+  text-shadow: 5px -5px 3px gray;
+}
+
+.upper {
+  text-transform: uppercase;
+  text-decoration: line-through;
+  text-indent: 50px;
+}
+
+.spacing {
+  letter-spacing: 30px;
+  word-spacing: 50px;
+}
+
+/* селектор id */
+#italicBold {
+  font-style: italic;
+  font-weight: bold;
+}
+
+/* ===== lab 4.3 ===== */
+a {
+  color: purple;
+}
+
+.main > a {
+  color: green;
+}
+
+.square {
+  list-style-type: square;
+}
+
+.no-marker ul ul {
+  list-style: none;
+}
+
+.no-underline a {
+  text-decoration: none;
+}
